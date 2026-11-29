@@ -1,0 +1,866 @@
+{
+  "version": "1.3",
+  "description": "Publication-ready color mappings for scientific plots in scientific-plotting-constraints skill. Tissue mapping updated from references/color_map_all_tissue.md; tissue category colors and LD reference-variant colors added.",
+  "sources": {
+    "tissue_colors": "references/tissue_colors.txt",
+    "skill_md": "SKILL.md",
+    "tissue_color_map_md": "references/color_map_all_tissue.md"
+  },
+  "tissues": {
+    "lookup_keys": [
+      "long_name",
+      "short_name"
+    ],
+    "missing_color": "#999999",
+    "by_long_name": {
+      "Adipose-Abdominal Subcutaneous Fat": "#FF6600",
+      "Adipose-Dorsal Fat": "#FF8877",
+      "Adipose-Greater Omentum": "#FFAA00",
+      "Adipose-Perirenal Fat": "#EE5500",
+      "Adrenal Gland": "#33DD33",
+      "Artery-Aorta": "#FF5555",
+      "Artery-Pulmonary Artery": "#DD3355",
+      "Bone Marrow": "#CC77FF",
+      "Brain-Cerebellum Hemisphere": "#BBEE99",
+      "Brain-Cerebral Cortex": "#EEEE00",
+      "Brain-Hypothalamus": "#CCFF00",
+      "Brain-Medulla Oblongata": "#DDFF33",
+      "Brain-Parietal Lobe": "#FFFF00",
+      "Epididymis": "#33AAFF",
+      "Esophagus": "#552200",
+      "Fallopian Tube": "#FF99BB",
+      "Gallbladder": "#331FCC",
+      "Heart Left Ventricle": "#660099",
+      "Kidney Renal Cortex": "#BB5511",
+      "Large Intestine-Cecum": "#FFCC66",
+      "Large Intestine-Colon": "#CC9955",
+      "Large Intestine-Rectum": "#EEBB77",
+      "Lingual Apex": "#99BB88",
+      "Liver": "#AABB66",
+      "Lung Right Apex": "#99FF00",
+      "Lymph Nodes-Submandibular": "#CC66FF",
+      "Lymph Nodes-Tonsil": "#990055",
+      "Mammary Gland": "#33CCCC",
+      "Muscle-Biceps Femoris": "#AAAAFF",
+      "Muscle-Diaphragm": "#AA8899",
+      "Muscle-Longissimus Dorsi": "#AA55FF",
+      "Muscle-Psoas_Major": "#AA88CC",
+      "Muscle-Rectus_Abdominis": "#7733DD",
+      "Muscle-Semimembranosus": "#AA6666",
+      "Muscle-Soleus": "#AA7777",
+      "Muscle-Triceps_Brachii": "#8855FF",
+      "Ovary": "#FFAAFF",
+      "Penis": "#9966FF",
+      "Pituitary": "#AAFF99",
+      "Prostate": "#77CCBB",
+      "Rostrum": "#FFAA55",
+      "Seminal Vesicles": "#44DD99",
+      "Skin-Abdominal": "#0000FF",
+      "Skin-Dorsal": "#0055AA",
+      "Small Intestine-Duodenum": "#FF9933",
+      "Small Intestine-Ileum": "#FFAA77",
+      "Small Intestine-Jejunum": "#FFBB99",
+      "Spleen": "#778855",
+      "Stomach": "#FFDD99",
+      "Testis": "#AAAAAA",
+      "Thymus": "#0066AA",
+      "Trachea": "#66CC99",
+      "Urinary Bladder": "#5599DD",
+      "Uterine Horns": "#FF66FF",
+      "Vagina": "#FF5599",
+      "Whole Blood": "#FF00BB"
+    },
+    "by_short_name": {
+      "ADPAS": "#FF6600",
+      "ADPDO": "#FF8877",
+      "ADPGO": "#FFAA00",
+      "ADPPF": "#EE5500",
+      "ADRGL": "#33DD33",
+      "ARTAO": "#FF5555",
+      "ARTPU": "#DD3355",
+      "BONMA": "#CC77FF",
+      "BRACH": "#BBEE99",
+      "BRACC": "#EEEE00",
+      "BRAHY": "#CCFF00",
+      "BRAMO": "#DDFF33",
+      "BRAPL": "#FFFF00",
+      "EPIDI": "#33AAFF",
+      "ESOPH": "#552200",
+      "FALTU": "#FF99BB",
+      "GALLB": "#331FCC",
+      "HEALV": "#660099",
+      "KIDRC": "#BB5511",
+      "LICEC": "#FFCC66",
+      "LICOL": "#CC9955",
+      "LIREC": "#EEBB77",
+      "LINAP": "#99BB88",
+      "LIVER": "#AABB66",
+      "LUNRA": "#99FF00",
+      "LNSUB": "#CC66FF",
+      "LNTON": "#990055",
+      "MAMGL": "#33CCCC",
+      "MUSBF": "#AAAAFF",
+      "MUSDI": "#AA8899",
+      "MUSLD": "#AA55FF",
+      "MUSPM": "#AA88CC",
+      "MUSRA": "#7733DD",
+      "MUSSE": "#AA6666",
+      "MUSSO": "#AA7777",
+      "MUSTB": "#8855FF",
+      "OVARY": "#FFAAFF",
+      "PENIS": "#9966FF",
+      "PITUI": "#AAFF99",
+      "PROST": "#77CCBB",
+      "ROSTR": "#FFAA55",
+      "SEMVE": "#44DD99",
+      "SKIAB": "#0000FF",
+      "SKIDO": "#0055AA",
+      "SIDUO": "#FF9933",
+      "SIILE": "#FFAA77",
+      "SIJEJ": "#FFBB99",
+      "SPLEE": "#778855",
+      "STOMA": "#FFDD99",
+      "TESTI": "#AAAAAA",
+      "THYMU": "#0066AA",
+      "TRACH": "#66CC99",
+      "URIBL": "#5599DD",
+      "UTEHO": "#FF66FF",
+      "VAGIN": "#FF5599",
+      "WHOBL": "#FF00BB"
+    },
+    "metadata": [
+      {
+        "cn_name": "腹部皮下脂肪",
+        "color": "#FF6600",
+        "long_name": "Adipose-Abdominal Subcutaneous Fat",
+        "short_name": "ADPAS",
+        "category_cn": "脂肪组织",
+        "category_en": "Adipose Tissue"
+      },
+      {
+        "cn_name": "背部脂肪",
+        "color": "#FF8877",
+        "long_name": "Adipose-Dorsal Fat",
+        "short_name": "ADPDO",
+        "category_cn": "脂肪组织",
+        "category_en": "Adipose Tissue"
+      },
+      {
+        "cn_name": "大网膜脂肪",
+        "color": "#FFAA00",
+        "long_name": "Adipose-Greater Omentum",
+        "short_name": "ADPGO",
+        "category_cn": "脂肪组织",
+        "category_en": "Adipose Tissue"
+      },
+      {
+        "cn_name": "肾周脂肪",
+        "color": "#EE5500",
+        "long_name": "Adipose-Perirenal Fat",
+        "short_name": "ADPPF",
+        "category_cn": "脂肪组织",
+        "category_en": "Adipose Tissue"
+      },
+      {
+        "cn_name": "肾上腺",
+        "color": "#33DD33",
+        "long_name": "Adrenal Gland",
+        "short_name": "ADRGL",
+        "category_cn": "内分泌",
+        "category_en": "Endocrine"
+      },
+      {
+        "cn_name": "主动脉",
+        "color": "#FF5555",
+        "long_name": "Artery-Aorta",
+        "short_name": "ARTAO",
+        "category_cn": "循环系统",
+        "category_en": "Circulatory System"
+      },
+      {
+        "cn_name": "肺动脉",
+        "color": "#DD3355",
+        "long_name": "Artery-Pulmonary Artery",
+        "short_name": "ARTPU",
+        "category_cn": "循环系统",
+        "category_en": "Circulatory System"
+      },
+      {
+        "cn_name": "骨髓（简骨）",
+        "color": "#CC77FF",
+        "long_name": "Bone Marrow",
+        "short_name": "BONMA",
+        "category_cn": "免疫系统",
+        "category_en": "Immune System"
+      },
+      {
+        "cn_name": "小脑半球",
+        "color": "#BBEE99",
+        "long_name": "Brain-Cerebellum Hemisphere",
+        "short_name": "BRACH",
+        "category_cn": "脑",
+        "category_en": "Brain"
+      },
+      {
+        "cn_name": "大脑皮层",
+        "color": "#EEEE00",
+        "long_name": "Brain-Cerebral Cortex",
+        "short_name": "BRACC",
+        "category_cn": "脑",
+        "category_en": "Brain"
+      },
+      {
+        "cn_name": "下丘脑",
+        "color": "#CCFF00",
+        "long_name": "Brain-Hypothalamus",
+        "short_name": "BRAHY",
+        "category_cn": "脑",
+        "category_en": "Brain"
+      },
+      {
+        "cn_name": "延髓",
+        "color": "#DDFF33",
+        "long_name": "Brain-Medulla Oblongata",
+        "short_name": "BRAMO",
+        "category_cn": "脑",
+        "category_en": "Brain"
+      },
+      {
+        "cn_name": "顶叶",
+        "color": "#FFFF00",
+        "long_name": "Brain-Parietal Lobe",
+        "short_name": "BRAPL",
+        "category_cn": "脑",
+        "category_en": "Brain"
+      },
+      {
+        "cn_name": "附睾",
+        "color": "#33AAFF",
+        "long_name": "Epididymis",
+        "short_name": "EPIDI",
+        "category_cn": "生殖",
+        "category_en": "Reproductive"
+      },
+      {
+        "cn_name": "食管",
+        "color": "#552200",
+        "long_name": "Esophagus",
+        "short_name": "ESOPH",
+        "category_cn": "消化",
+        "category_en": "Digestive"
+      },
+      {
+        "cn_name": "输卵管",
+        "color": "#FF99BB",
+        "long_name": "Fallopian Tube",
+        "short_name": "FALTU",
+        "category_cn": "生殖",
+        "category_en": "Reproductive"
+      },
+      {
+        "cn_name": "胆囊",
+        "color": "#331FCC",
+        "long_name": "Gallbladder",
+        "short_name": "GALLB",
+        "category_cn": "消化",
+        "category_en": "Digestive"
+      },
+      {
+        "cn_name": "左心室",
+        "color": "#660099",
+        "long_name": "Heart Left Ventricle",
+        "short_name": "HEALV",
+        "category_cn": "循环系统",
+        "category_en": "Circulatory System"
+      },
+      {
+        "cn_name": "肾皮质",
+        "color": "#BB5511",
+        "long_name": "Kidney Renal Cortex",
+        "short_name": "KIDRC",
+        "category_cn": "泌尿",
+        "category_en": "Urinary"
+      },
+      {
+        "cn_name": "盲肠",
+        "color": "#FFCC66",
+        "long_name": "Large Intestine-Cecum",
+        "short_name": "LICEC",
+        "category_cn": "消化",
+        "category_en": "Digestive"
+      },
+      {
+        "cn_name": "结肠",
+        "color": "#CC9955",
+        "long_name": "Large Intestine-Colon",
+        "short_name": "LICOL",
+        "category_cn": "消化",
+        "category_en": "Digestive"
+      },
+      {
+        "cn_name": "直肠",
+        "color": "#EEBB77",
+        "long_name": "Large Intestine-Rectum",
+        "short_name": "LIREC",
+        "category_cn": "消化",
+        "category_en": "Digestive"
+      },
+      {
+        "cn_name": "舌尖",
+        "color": "#99BB88",
+        "long_name": "Lingual Apex",
+        "short_name": "LINAP",
+        "category_cn": "消化",
+        "category_en": "Digestive"
+      },
+      {
+        "cn_name": "肝脏",
+        "color": "#AABB66",
+        "long_name": "Liver",
+        "short_name": "LIVER",
+        "category_cn": "消化",
+        "category_en": "Digestive"
+      },
+      {
+        "cn_name": "尖叶",
+        "color": "#99FF00",
+        "long_name": "Lung Right Apex",
+        "short_name": "LUNRA",
+        "category_cn": "呼吸",
+        "category_en": "Respiratory"
+      },
+      {
+        "cn_name": "颌下淋巴结",
+        "color": "#CC66FF",
+        "long_name": "Lymph Nodes-Submandibular",
+        "short_name": "LNSUB",
+        "category_cn": "免疫系统",
+        "category_en": "Immune System"
+      },
+      {
+        "cn_name": "扁桃体",
+        "color": "#990055",
+        "long_name": "Lymph Nodes-Tonsil",
+        "short_name": "LNTON",
+        "category_cn": "免疫系统",
+        "category_en": "Immune System"
+      },
+      {
+        "cn_name": "乳腺",
+        "color": "#33CCCC",
+        "long_name": "Mammary Gland",
+        "short_name": "MAMGL",
+        "category_cn": "生殖",
+        "category_en": "Reproductive"
+      },
+      {
+        "cn_name": "股二头肌",
+        "color": "#AAAAFF",
+        "long_name": "Muscle-Biceps Femoris",
+        "short_name": "MUSBF",
+        "category_cn": "肌肉",
+        "category_en": "Muscle"
+      },
+      {
+        "cn_name": "膈肌",
+        "color": "#AA8899",
+        "long_name": "Muscle-Diaphragm",
+        "short_name": "MUSDI",
+        "category_cn": "肌肉",
+        "category_en": "Muscle"
+      },
+      {
+        "cn_name": "背腰最长肌",
+        "color": "#AA55FF",
+        "long_name": "Muscle-Longissimus Dorsi",
+        "short_name": "MUSLD",
+        "category_cn": "肌肉",
+        "category_en": "Muscle"
+      },
+      {
+        "cn_name": "腰大肌",
+        "color": "#AA88CC",
+        "long_name": "Muscle-Psoas_Major",
+        "short_name": "MUSPM",
+        "category_cn": "肌肉",
+        "category_en": "Muscle"
+      },
+      {
+        "cn_name": "腹直肌",
+        "color": "#7733DD",
+        "long_name": "Muscle-Rectus_Abdominis",
+        "short_name": "MUSRA",
+        "category_cn": "肌肉",
+        "category_en": "Muscle"
+      },
+      {
+        "cn_name": "半膜肌",
+        "color": "#AA6666",
+        "long_name": "Muscle-Semimembranosus",
+        "short_name": "MUSSE",
+        "category_cn": "肌肉",
+        "category_en": "Muscle"
+      },
+      {
+        "cn_name": "比目鱼肌",
+        "color": "#AA7777",
+        "long_name": "Muscle-Soleus",
+        "short_name": "MUSSO",
+        "category_cn": "肌肉",
+        "category_en": "Muscle"
+      },
+      {
+        "cn_name": "臂三头肌",
+        "color": "#8855FF",
+        "long_name": "Muscle-Triceps_Brachii",
+        "short_name": "MUSTB",
+        "category_cn": "肌肉",
+        "category_en": "Muscle"
+      },
+      {
+        "cn_name": "卵巢",
+        "color": "#FFAAFF",
+        "long_name": "Ovary",
+        "short_name": "OVARY",
+        "category_cn": "生殖",
+        "category_en": "Reproductive"
+      },
+      {
+        "cn_name": "阴茎体",
+        "color": "#9966FF",
+        "long_name": "Penis",
+        "short_name": "PENIS",
+        "category_cn": "生殖",
+        "category_en": "Reproductive"
+      },
+      {
+        "cn_name": "垂体",
+        "color": "#AAFF99",
+        "long_name": "Pituitary",
+        "short_name": "PITUI",
+        "category_cn": "内分泌",
+        "category_en": "Endocrine"
+      },
+      {
+        "cn_name": "前列腺",
+        "color": "#77CCBB",
+        "long_name": "Prostate",
+        "short_name": "PROST",
+        "category_cn": "生殖",
+        "category_en": "Reproductive"
+      },
+      {
+        "cn_name": "吻突",
+        "color": "#FFAA55",
+        "long_name": "Rostrum",
+        "short_name": "ROSTR",
+        "category_cn": "皮肤",
+        "category_en": "Skin"
+      },
+      {
+        "cn_name": "精囊腺",
+        "color": "#44DD99",
+        "long_name": "Seminal Vesicles",
+        "short_name": "SEMVE",
+        "category_cn": "生殖",
+        "category_en": "Reproductive"
+      },
+      {
+        "cn_name": "腹部皮肤",
+        "color": "#0000FF",
+        "long_name": "Skin-Abdominal",
+        "short_name": "SKIAB",
+        "category_cn": "皮肤",
+        "category_en": "Skin"
+      },
+      {
+        "cn_name": "背部皮肤",
+        "color": "#0055AA",
+        "long_name": "Skin-Dorsal",
+        "short_name": "SKIDO",
+        "category_cn": "皮肤",
+        "category_en": "Skin"
+      },
+      {
+        "cn_name": "十二指肠",
+        "color": "#FF9933",
+        "long_name": "Small Intestine-Duodenum",
+        "short_name": "SIDUO",
+        "category_cn": "消化",
+        "category_en": "Digestive"
+      },
+      {
+        "cn_name": "回肠",
+        "color": "#FFAA77",
+        "long_name": "Small Intestine-Ileum",
+        "short_name": "SIILE",
+        "category_cn": "消化",
+        "category_en": "Digestive"
+      },
+      {
+        "cn_name": "空肠",
+        "color": "#FFBB99",
+        "long_name": "Small Intestine-Jejunum",
+        "short_name": "SIJEJ",
+        "category_cn": "消化",
+        "category_en": "Digestive"
+      },
+      {
+        "cn_name": "脾脏",
+        "color": "#778855",
+        "long_name": "Spleen",
+        "short_name": "SPLEE",
+        "category_cn": "免疫系统",
+        "category_en": "Immune System"
+      },
+      {
+        "cn_name": "胃",
+        "color": "#FFDD99",
+        "long_name": "Stomach",
+        "short_name": "STOMA",
+        "category_cn": "消化",
+        "category_en": "Digestive"
+      },
+      {
+        "cn_name": "睾丸",
+        "color": "#AAAAAA",
+        "long_name": "Testis",
+        "short_name": "TESTI",
+        "category_cn": "生殖",
+        "category_en": "Reproductive"
+      },
+      {
+        "cn_name": "胸腺",
+        "color": "#0066AA",
+        "long_name": "Thymus",
+        "short_name": "THYMU",
+        "category_cn": "免疫系统",
+        "category_en": "Immune System"
+      },
+      {
+        "cn_name": "气管",
+        "color": "#66CC99",
+        "long_name": "Trachea",
+        "short_name": "TRACH",
+        "category_cn": "呼吸",
+        "category_en": "Respiratory"
+      },
+      {
+        "cn_name": "膀胱",
+        "color": "#5599DD",
+        "long_name": "Urinary Bladder",
+        "short_name": "URIBL",
+        "category_cn": "泌尿",
+        "category_en": "Urinary"
+      },
+      {
+        "cn_name": "子宫角",
+        "color": "#FF66FF",
+        "long_name": "Uterine Horns",
+        "short_name": "UTEHO",
+        "category_cn": "生殖",
+        "category_en": "Reproductive"
+      },
+      {
+        "cn_name": "阴道",
+        "color": "#FF5599",
+        "long_name": "Vagina",
+        "short_name": "VAGIN",
+        "category_cn": "生殖",
+        "category_en": "Reproductive"
+      },
+      {
+        "cn_name": "血液",
+        "color": "#FF00BB",
+        "long_name": "Whole Blood",
+        "short_name": "WHOBL",
+        "category_cn": "循环系统",
+        "category_en": "Circulatory System"
+      }
+    ]
+  },
+  "stages": {
+    "lookup_keys": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "all"
+    ],
+    "missing_color": "#999999",
+    "labels": {
+      "1": "D3",
+      "2": "D28",
+      "3": "D100",
+      "4": "D220",
+      "all": "All"
+    },
+    "colors": {
+      "1": "#A8C77B",
+      "2": "#6492BE",
+      "3": "#E4A352",
+      "4": "#D96E74",
+      "all": "#666666"
+    }
+  },
+  "qtl_types": {
+    "lookup_keys": [
+      "eQTL",
+      "enQTL",
+      "eeQTL",
+      "puQTL",
+      "isoQTL",
+      "stQTL",
+      "3'aQTL",
+      "sQTL"
+    ],
+    "missing_color": "#999999",
+    "qtl_labels": {
+      "eQTL": "eQTL",
+      "enQTL": "enQTL",
+      "eeQTL": "eeQTL",
+      "puQTL": "puQTL",
+      "isoQTL": "isoQTL",
+      "stQTL": "stQTL",
+      "3'aQTL": "3'aQTL",
+      "sQTL": "sQTL"
+    },
+    "phenotype_labels": {
+      "eQTL": "Gene",
+      "enQTL": "Enhancer",
+      "eeQTL": "Exon",
+      "puQTL": "Promoter",
+      "isoQTL": "Isoform",
+      "stQTL": "RNA stability",
+      "3'aQTL": "3'APA",
+      "sQTL": "Splicing"
+    },
+    "by_abbreviation": {
+      "eQTL": {
+        "full_name": "cis-eQTL",
+        "molecular_phenotype": "Gene expression",
+        "qtl_label": "eQTL",
+        "phenotype_label": "Gene",
+        "color": "#A50026",
+        "path": "cis_eQTL_v3/"
+      },
+      "enQTL": {
+        "full_name": "cis-enQTL",
+        "molecular_phenotype": "Enhancer activity",
+        "qtl_label": "enQTL",
+        "phenotype_label": "Enhancer",
+        "color": "#FDCC7D",
+        "path": "2026_season2/20260403.enhancer/cis_eeqtl/"
+      },
+      "eeQTL": {
+        "full_name": "cis-exon-eQTL",
+        "molecular_phenotype": "Exon usage",
+        "qtl_label": "eeQTL",
+        "phenotype_label": "Exon",
+        "color": "#DC3B2C",
+        "path": "2026_season2/20260413.exon/cis_exeqtl/"
+      },
+      "puQTL": {
+        "full_name": "cis-puQTL",
+        "molecular_phenotype": "Promoter usage",
+        "qtl_label": "puQTL",
+        "phenotype_label": "Promoter",
+        "color": "#DEF2F7",
+        "path": "2026_season2/20260420.promoter/cis_pu_qtl/"
+      },
+      "isoQTL": {
+        "full_name": "cis-isoform-QTL",
+        "molecular_phenotype": "Isoform expression",
+        "qtl_label": "isoQTL",
+        "phenotype_label": "Isoform",
+        "color": "#F7874E",
+        "path": "2026_season2/20260506.isoform_qtl/cis_isoform_qtl/"
+      },
+      "stQTL": {
+        "full_name": "cis-stability-QTL",
+        "molecular_phenotype": "RNA stability",
+        "qtl_label": "stQTL",
+        "phenotype_label": "RNA stability",
+        "color": "#9DCEE2",
+        "path": "2026_season2/20260428.rna_stability/cis_stability_qtl/"
+      },
+      "3'aQTL": {
+        "full_name": "cis-apa-QTL",
+        "molecular_phenotype": "Alternative polyadenylation (APA)",
+        "qtl_label": "3'aQTL",
+        "phenotype_label": "3'APA",
+        "color": "#5E93C3",
+        "path": "2026_season2/20260518.3apa_deduplicate/cis_apa_qtl/"
+      },
+      "sQTL": {
+        "full_name": "cis-sQTL",
+        "molecular_phenotype": "Splicing",
+        "qtl_label": "sQTL",
+        "phenotype_label": "Splicing",
+        "color": "#384C9F",
+        "path": "cis_sQTL_v1/"
+      }
+    }
+  },
+  "sex": {
+    "lookup_keys": [
+      "F",
+      "M"
+    ],
+    "missing_color": "#999999",
+    "colors": {
+      "F": "#DF8C6A",
+      "M": "#4A60A8"
+    }
+  },
+  "strain": {
+    "lookup_keys": [
+      "LY",
+      "YL"
+    ],
+    "missing_color": "#999999",
+    "colors": {
+      "LY": "#6F8FA8",
+      "YL": "#B07AA1"
+    }
+  },
+  "tissue_categories": {
+    "lookup_keys": [
+      "category_cn",
+      "category_en"
+    ],
+    "missing_color": "#999999",
+    "by_cn": {
+      "脂肪组织": {
+        "category_en": "Adipose Tissue",
+        "color": "#F28E2B"
+      },
+      "内分泌": {
+        "category_en": "Endocrine",
+        "color": "#BAB0AC"
+      },
+      "循环系统": {
+        "category_en": "Circulatory System",
+        "color": "#E15759"
+      },
+      "免疫系统": {
+        "category_en": "Immune System",
+        "color": "#59A14F"
+      },
+      "脑": {
+        "category_en": "Brain",
+        "color": "#B07AA1"
+      },
+      "生殖": {
+        "category_en": "Reproductive",
+        "color": "#FF9DA7"
+      },
+      "消化": {
+        "category_en": "Digestive",
+        "color": "#EDC948"
+      },
+      "泌尿": {
+        "category_en": "Urinary",
+        "color": "#4E79A7"
+      },
+      "呼吸": {
+        "category_en": "Respiratory",
+        "color": "#76B7B2"
+      },
+      "肌肉": {
+        "category_en": "Muscle",
+        "color": "#9C755F"
+      },
+      "皮肤": {
+        "category_en": "Skin",
+        "color": "#D4A373"
+      }
+    },
+    "by_en": {
+      "Adipose Tissue": {
+        "category_cn": "脂肪组织",
+        "color": "#F28E2B"
+      },
+      "Endocrine": {
+        "category_cn": "内分泌",
+        "color": "#BAB0AC"
+      },
+      "Circulatory System": {
+        "category_cn": "循环系统",
+        "color": "#E15759"
+      },
+      "Immune System": {
+        "category_cn": "免疫系统",
+        "color": "#59A14F"
+      },
+      "Brain": {
+        "category_cn": "脑",
+        "color": "#B07AA1"
+      },
+      "Reproductive": {
+        "category_cn": "生殖",
+        "color": "#FF9DA7"
+      },
+      "Digestive": {
+        "category_cn": "消化",
+        "color": "#EDC948"
+      },
+      "Urinary": {
+        "category_cn": "泌尿",
+        "color": "#4E79A7"
+      },
+      "Respiratory": {
+        "category_cn": "呼吸",
+        "color": "#76B7B2"
+      },
+      "Muscle": {
+        "category_cn": "肌肉",
+        "color": "#9C755F"
+      },
+      "Skin": {
+        "category_cn": "皮肤",
+        "color": "#D4A373"
+      }
+    }
+  },
+  "ld": {
+    "description": "LD reference-variant plot colors (locus zoom / LD annotation). The reference variant is drawn as a diamond; other SNPs are colored by LD r^2 with the reference variant.",
+    "ref_variant": {
+      "label": "LD ref var",
+      "color": "#774187",
+      "shape": "diamond"
+    },
+    "bins": [
+      {
+        "r2_min": 0.8,
+        "r2_max": 1.0,
+        "color": "#C84227",
+        "label": "0.8 <= r2 < 1.0"
+      },
+      {
+        "r2_min": 0.6,
+        "r2_max": 0.8,
+        "color": "#DDB43A",
+        "label": "0.6 <= r2 < 0.8"
+      },
+      {
+        "r2_min": 0.4,
+        "r2_max": 0.6,
+        "color": "#80B353",
+        "label": "0.4 <= r2 < 0.6"
+      },
+      {
+        "r2_min": 0.2,
+        "r2_max": 0.4,
+        "color": "#29A1C3",
+        "label": "0.2 <= r2 < 0.4"
+      },
+      {
+        "r2_min": 0.0,
+        "r2_max": 0.2,
+        "color": "#43388B",
+        "label": "0 <= r2 < 0.2"
+      }
+    ]
+  }
+}
