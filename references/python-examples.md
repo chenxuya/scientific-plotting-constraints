@@ -20,7 +20,8 @@ FONT_SIZE = 6              # 所有文字大小（pt）
 TICK_FONT_SIZE = 6         # tick labels 大小（pt）；冲突时可临时改为 4
 LINE_WIDTH = 0.8           # 折线宽度
 SCATTER_SIZE = 4           # matplotlib 散点大小
-ERROR_LINE_WIDTH = 0.5     # 误差线/辅助线宽度
+ERROR_LINE_WIDTH = 0.5     # 误差线/辅助线宽度（pt）
+AXIS_LINE_WIDTH = 0.5      # X/Y spine 与 tick 线宽（pt，不是 mm）
 DPI = 300                  # 输出分辨率
 OUTPUT_FILE = 'figure_1a.png'
 
@@ -50,9 +51,9 @@ plt.rcParams.update({
     'xtick.labelsize': TICK_FONT_SIZE,
     'ytick.labelsize': TICK_FONT_SIZE,
     'legend.fontsize': FONT_SIZE,
-    'axes.linewidth': ERROR_LINE_WIDTH,
-    'xtick.major.width': ERROR_LINE_WIDTH,
-    'ytick.major.width': ERROR_LINE_WIDTH,
+    'axes.linewidth': AXIS_LINE_WIDTH,       # matplotlib 单位为 pt
+    'xtick.major.width': AXIS_LINE_WIDTH,    # 0.5 pt，不是 0.5 mm
+    'ytick.major.width': AXIS_LINE_WIDTH,
     'xtick.direction': 'out',
     'ytick.direction': 'out',
 })
@@ -85,9 +86,9 @@ plt.rcParams.update({
     'xtick.labelsize': 6,
     'ytick.labelsize': 6,
     'legend.fontsize': 6,
-    'axes.linewidth': 0.5,
-    'xtick.major.width': 0.5,
-    'ytick.major.width': 0.5,
+    'axes.linewidth': 0.5,       # X/Y spine 0.5 pt
+    'xtick.major.width': 0.5,    # xtick 0.5 pt，不是 0.5 mm
+    'ytick.major.width': 0.5,    # ytick 0.5 pt，不是 0.5 mm
     'xtick.direction': 'out',
     'ytick.direction': 'out',
 })

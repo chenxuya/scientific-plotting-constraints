@@ -21,6 +21,7 @@ tick_size  <- 6            # tick labels 大小（pt）；冲突时可临时改�
 line_width <- 0.8          # 折线宽度
 point_size <- 2            # ggplot2 散点大小
 aux_width  <- 0.5          # 误差线/辅助线宽度
+axis_line_width_pt <- 0.5  # X/Y spine 与 tick 线宽（pt，不是 mm）
 dpi        <- 300          # 输出分辨率
 output_file <- "figure_1a.png"
 
@@ -41,8 +42,9 @@ theme_pub <- function() {
       panel.border = element_blank(),
       panel.grid.major = element_blank(),
       panel.grid.minor = element_blank(),
-      axis.line = element_line(colour = "black", linewidth = 0.3),
-      axis.ticks = element_line(colour = "black", linewidth = 0.3),
+      # element_line 的 linewidth 单位是 mm；除以 .pt 将 0.5 pt 换算为 mm
+      axis.line = element_line(colour = "black", linewidth = axis_line_width_pt / .pt),
+      axis.ticks = element_line(colour = "black", linewidth = axis_line_width_pt / .pt),
       axis.ticks.length = unit(2, "pt"),
       plot.title = element_text(size = base_size, face = "plain", hjust = 0.5),
       axis.title = element_text(size = base_size, face = "plain"),
@@ -73,8 +75,9 @@ theme_pub <- function() {
       panel.border = element_blank(),
       panel.grid.major = element_blank(),
       panel.grid.minor = element_blank(),
-      axis.line = element_line(colour = "black", linewidth = 0.3),
-      axis.ticks = element_line(colour = "black", linewidth = 0.3),
+      # 0.5 pt，不是 0.5 mm；element_line 以 mm 计，必须除以 .pt
+      axis.line = element_line(colour = "black", linewidth = 0.5 / .pt),
+      axis.ticks = element_line(colour = "black", linewidth = 0.5 / .pt),
       axis.ticks.length = unit(2, "pt"),
       plot.title = element_text(size = 6, face = "plain", hjust = 0.5),
       axis.title = element_text(size = 6, face = "plain"),

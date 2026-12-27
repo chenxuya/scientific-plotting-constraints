@@ -73,6 +73,7 @@ compatibility: >
 ## 3. Lines, Points and Axes
 
 - 折线 `linewidth = 0.8`；散点 matplotlib `s=4`，ggplot2 `size=2`；辅助线 `linewidth = 0.5`。
+- **X/Y 轴 spine 与 x/y tick 的线宽统一为 0.5 pt，禁止写成 0.5 mm。** matplotlib 的线宽单位是 pt，直接设置 `axes.linewidth = 0.5`、`xtick.major.width = 0.5`、`ytick.major.width = 0.5`。ggplot2 的 `element_line(linewidth)` 单位是 mm，必须写 `linewidth = 0.5 / .pt`（约 0.176 mm），不能直接写 `linewidth = 0.5`（那表示 0.5 mm）。
 - 隐藏 top 和 right spine；刻度线朝外；matplotlib 保存用 `bbox_inches='tight'`；ggplot2 用 `theme(panel.border = element_blank())`。
 
 ## 4. Legend — 图例规范
@@ -126,7 +127,7 @@ compatibility: >
 2. **已调用 `register_arial()` 且无异常；实际解析的字体文件确认为 Arial（非 DejaVu Sans 回退）**；所有文字为 Arial 6 pt、不加粗；保存前已用 `verify_fonts()` 验证实际字体大小。
 3. 单面板 1.3×1.3 in；多面板先保证每个 panel 1.3×1.3 in，≤6 时同一行；总宽度 ≤ 8.27 in；有图例时宽度 +0.5 in。
 4. 文本重叠时先旋转/调整布局，再考虑放大单个 panel；仍无法解决时 tick labels 可降至 4 pt。
-5. top/right spine 隐藏；调用 `tight_layout()` 或等效；保存参数含 `dpi=300` 和 `bbox_inches='tight'`。
+5. top/right spine 隐藏；X/Y 轴 spine 和 tick 线宽均为 **0.5 pt**（ggplot2 用 `0.5 / .pt` 换算，非 0.5 mm）；调用 `tight_layout()` 或等效；保存参数含 `dpi=300` 和 `bbox_inches='tight'`。
 6. 图例无框、位于右侧。
 7. 颜色色觉友好；tissue/stage/QTL/分子表型/LD 使用 `color_mappings.json` 固定映射。
 8. stage 标签显示为 `D3/D28/D100/D220/All`；QTL/分子表型标签根据数据含义正确选择，不混淆。
